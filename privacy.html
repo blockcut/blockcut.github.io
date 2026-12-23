@@ -7,11 +7,11 @@
     <style>
       :root {
         color-scheme: dark;
-        --bg: #0b1636;
+        --bg: #0a1431;
         --card: #132454;
         --border: rgba(154, 198, 255, 0.24);
         --text: #eef4ff;
-        --muted: rgba(226, 238, 255, 0.76);
+        --muted: rgba(226, 238, 255, 0.78);
         --accent: #67e8f9;
       }
       * { box-sizing: border-box; }
@@ -20,11 +20,11 @@
         font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
         background: radial-gradient(circle at top, #1b3884 0%, var(--bg) 65%);
         color: var(--text);
-        line-height: 1.62;
+        line-height: 1.64;
         padding: 24px 16px 48px;
       }
       main {
-        max-width: 760px;
+        max-width: 780px;
         margin: 0 auto;
         background: var(--card);
         border: 1px solid var(--border);
@@ -40,12 +40,12 @@
         gap: 12px;
         margin-bottom: 18px;
       }
-      h1 { margin: 0; font-size: 26px; }
+      h1 { margin: 0; font-size: 25px; }
       h2 { margin: 24px 0 8px; font-size: 18px; color: var(--accent); }
       p, li { color: var(--muted); margin: 8px 0; font-size: 15px; }
       ul { padding-left: 20px; }
       a { color: var(--accent); }
-      .meta { font-size: 13px; color: rgba(226, 238, 255, 0.62); }
+      .meta { font-size: 13px; color: rgba(226, 238, 255, 0.64); }
       .lang-btns { display: inline-flex; gap: 8px; }
       .lang-btns button {
         border: 1px solid var(--border);
@@ -61,6 +61,15 @@
         border-color: #86efac;
         color: #052e16;
       }
+      .footer-nav {
+        margin-top: 28px;
+        padding-top: 16px;
+        border-top: 1px solid var(--border);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        font-size: 14px;
+      }
       .hidden { display: none; }
     </style>
   </head>
@@ -69,7 +78,9 @@
       <div class="top">
         <div>
           <h1 id="page-title">Privacy Policy — Block Cut</h1>
-          <div class="meta">Developer: Namses · Last updated: December 23, 2026</div>
+          <div class="meta">
+            App: Block Cut (com.blockcut.game) · Developer: Namses · Effective: December 23, 2026
+          </div>
         </div>
         <div class="lang-btns" role="group" aria-label="Language">
           <button type="button" id="btn-en" class="active" onclick="setLang('en')">English</button>
@@ -80,145 +91,286 @@
       <section id="content-en">
         <p>
           <strong>Namses</strong> (“we”, “us”, or “our”) develops and publishes the mobile puzzle game
-          <strong>Block Cut</strong>. This Privacy Policy explains what information is processed when you play
-          Block Cut, how it is used, and how you can control your privacy preferences.
+          <strong>Block Cut</strong> (package ID <code>com.blockcut.game</code>). This Privacy Policy explains what
+          information is processed when you use Block Cut, why it is used, which trusted partners may process data,
+          and how you can manage or delete your data.
         </p>
 
         <h2>1. Data Stored Locally on Your Device</h2>
         <p>
-          No account registration is required to play Block Cut. Your level progress, coins, unlocked worlds,
-          cube themes, Daily Challenge streaks, Arcade high scores, language, audio/haptics settings, and privacy
-          choices are stored locally on your device.
+          No user account or sign-in is required to play Block Cut. Your campaign progress, coins, unlocked worlds,
+          cube themes, Daily Challenge streaks, Arcade high scores, language, sound/haptics preferences, and privacy
+          choices are stored strictly locally on your device.
         </p>
 
-        <h2>2. Technical Diagnostics &amp; Analytics</h2>
-        <p>We use Google Firebase services to keep Block Cut stable and balanced:</p>
+        <h2>2. Diagnostics &amp; Gameplay Analytics (Google Firebase)</h2>
+        <p>To keep Block Cut stable, fast, and well-balanced, we use Google Firebase services:</p>
         <ul>
           <li>
-            <strong>Firebase Crashlytics (Essential):</strong> collects anonymized crash logs and basic device
-            state (OS version, device model) strictly to diagnose crashes and improve stability.
+            <strong>Firebase Crashlytics (Essential):</strong> collects anonymized crash reports, stack traces,
+            app version, OS version, and device model strictly to diagnose crashes and maintain app stability.
           </li>
           <li>
-            <strong>Firebase Analytics (Optional):</strong> collects anonymized gameplay events (such as level
-            starts, completions, and feature usage) to balance difficulty and improve gameplay. You can turn off
-            Analytics at any time in <em>Settings → Terms &amp; Privacy → Privacy Preferences</em>.
+            <strong>Firebase Analytics (Optional):</strong> collects anonymized, aggregated gameplay and session
+            events (such as level starts, completions, and feature usage) to tune difficulty and improve game
+            experience. You may turn off Analytics at any time in
+            <em>Settings → Terms &amp; Privacy → Privacy Preferences</em>.
           </li>
         </ul>
+        <p>
+          Learn more in the
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+          and
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a>.
+        </p>
 
         <h2>3. In-App Purchases</h2>
         <p>
-          Optional in-app purchases (such as coin packs or ad removal) are processed securely by
-          <strong>Google Play Billing</strong> (on Android) or <strong>Apple App Store</strong> (on iOS).
-          We never receive, access, or store your payment card numbers or billing credentials.
+          Optional in-app purchases (such as coin packs or permanent ad removal) are processed securely and directly
+          by <strong>Google Play Billing</strong> (Android) or <strong>Apple App Store</strong> (iOS). We never
+          collect, see, or store your credit card numbers or billing credentials — we only receive store transaction
+          confirmations required to grant or restore your items.
+        </p>
+        <p>
+          Store privacy policies:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play</a> ·
+          <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple App Store</a>.
         </p>
 
-        <h2>4. Advertising Partners</h2>
+        <h2>4. Advertising Partners (When Enabled)</h2>
         <p>
-          When advertising is enabled in the game, we may display optional rewarded ads and standard ads through
-          partner ad networks, including <strong>AppLovin MAX</strong> and <strong>Yandex Mobile Ads</strong>
-          (depending on region). Where required by law (such as GDPR in the EEA/UK or ATT on iOS), we request your
-          consent before using advertising identifiers for personalized ads. You can disable ad personalization at
-          any time in <em>Settings → Terms &amp; Privacy → Privacy Preferences</em> (non-personalized ads may still
-          be shown).
+          In versions of Block Cut where advertising is enabled, the game may display optional rewarded video ads
+          and standard ads through partner networks, including <strong>AppLovin MAX</strong> and
+          <strong>Yandex Mobile Ads</strong> (depending on region). When advertising is disabled (such as in initial
+          ad-free builds), no third-party ad network collects data from the app.
+        </p>
+        <p>
+          When ads are active, ad partners may process device advertising identifiers (AAID/IDFA), coarse IP-based
+          region, device specifications, and ad interaction metrics to deliver ads and prevent fraud. Where required
+          by law (including GDPR in the EEA/UK and App Tracking Transparency on iOS), we request your explicit
+          consent before enabling personalized ads. You can disable ad personalization at any time in
+          <em>Settings → Terms &amp; Privacy → Privacy Preferences</em> (non-personalized ads may still be shown) or
+          reset/limit your Advertising ID in your device’s system settings.
+        </p>
+        <p>
+          Partner privacy policies:
+          <a href="https://www.applovin.com/privacy/" target="_blank" rel="noopener noreferrer">AppLovin Privacy Policy</a> ·
+          <a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener noreferrer">Yandex Privacy Policy</a>.
         </p>
 
         <h2>5. Daily Challenge Date Verification</h2>
         <p>
-          To keep Daily Challenge streaks fair, the game may perform a lightweight internet request to verify the
-          current calendar date. No personal identifiers are sent during this check.
+          To keep Daily Challenge calendar streaks fair across devices, the game may send a lightweight internet
+          request to verify the current calendar date. No personal profile or account identifiers are sent or stored
+          by us for this check.
         </p>
 
-        <h2>6. Children’s Privacy</h2>
+        <h2>6. Data Retention &amp; International Transfers</h2>
+        <ul>
+          <li>
+            <strong>Local game data:</strong> stays on your device until you erase it inside the app or uninstall
+            Block Cut.
+          </li>
+          <li>
+            <strong>Diagnostics &amp; Analytics:</strong> Firebase Crashlytics crash logs are typically retained for
+            up to 90 days; Firebase Analytics event data is retained for up to 14 months under Google Firebase
+            retention settings.
+          </li>
+          <li>
+            <strong>International transfers:</strong> third-party service providers (Google, Apple, AppLovin, Yandex)
+            may process technical data on servers located outside your country under applicable legal safeguards
+            (such as Standard Contractual Clauses).
+          </li>
+        </ul>
+
+        <h2>7. Children’s Privacy</h2>
         <p>
-          Block Cut is intended for a general audience and is not directed to children under 13 (or the minimum
-          digital consent age in your country). We do not knowingly collect personal information from children. If
-          you believe a child has provided personal information to us, please contact us so we can promptly delete it.
+          Block Cut is designed for a general audience and is not directed to children under 13 (or the higher
+          minimum digital consent age required by local law, such as up to 16 in certain EEA countries without
+          parental consent). We do not knowingly collect personal data from children. If you believe a child has
+          provided personal information to us, please email
+          <a href="mailto:namsesstudio@gmail.com">namsesstudio@gmail.com</a> so we can promptly delete it.
         </p>
 
-        <h2>7. Your Rights &amp; Data Deletion</h2>
+        <h2>8. Your Privacy Rights (Global, GDPR &amp; CCPA/CPRA)</h2>
+        <ul>
+          <li>
+            <strong>In-App Controls &amp; Deletion:</strong> you can turn off optional Analytics and personalized
+            advertising at any time in <em>Settings → Terms &amp; Privacy → Privacy Preferences</em>, and delete all
+            local game data at any time via <em>Settings → Terms &amp; Privacy → Delete Data</em> or by uninstalling
+            the app. Permanent non-consumable store purchases can always be restored via
+            <em>Settings → Restore Purchases</em>.
+          </li>
+          <li>
+            <strong>EEA &amp; UK Residents (GDPR):</strong> you have the right to request access, rectification,
+            erasure, restriction, or portability of personal data processed about you, to withdraw consent at any
+            time without affecting prior lawful processing, and to lodge a complaint with your local data protection
+            supervisory authority.
+          </li>
+          <li>
+            <strong>California Residents (CCPA / CPRA):</strong> Namses does not sell your personal information for
+            money. Where advertising is enabled, you may opt out of sharing data for cross-context behavioral
+            advertising directly in <em>Settings → Terms &amp; Privacy → Privacy Preferences</em>. We will never
+            discriminate against you for exercising your privacy rights.
+          </li>
+        </ul>
+
+        <h2>9. Changes &amp; Official Language</h2>
         <p>
-          You can delete all local game data at any time inside the app via
-          <em>Settings → Terms &amp; Privacy → Delete Data</em>, or by uninstalling the app. Non-consumable store
-          purchases can always be restored through <em>Settings → Restore Purchases</em>.
+          We may update this Privacy Policy as Block Cut evolves (for example, when adding new features or partners).
+          The latest version is always published on this page with its updated effective date. In the event of any
+          discrepancy between translations, the <strong>English version prevails</strong>.
         </p>
 
-        <h2>8. Contact Us</h2>
+        <h2>10. Contact Us</h2>
         <p>
-          If you have any questions or privacy requests, please contact <strong>Namses</strong> at:
+          For any privacy questions, data rights requests, or support, please contact <strong>Namses</strong> at:
           <a href="mailto:namsesstudio@gmail.com">namsesstudio@gmail.com</a>.
         </p>
+
+        <div class="footer-nav">
+          <a href="/">Block Cut Home</a>
+          <a href="/terms.html">Terms of Use</a>
+        </div>
       </section>
 
       <section id="content-ru" class="hidden">
         <p>
           Разработчик <strong>Namses</strong> («мы») создаёт и публикует мобильную головоломку
-          <strong>Block Cut</strong>. Настоящая Политика конфиденциальности объясняет, какие данные обрабатываются
-          в игре, для чего они используются и как вы можете управлять настройками конфиденциальности.
+          <strong>Block Cut</strong> (идентификатор приложения <code>com.blockcut.game</code>). Настоящая Политика
+          конфиденциальности объясняет, какие данные обрабатываются в игре, зачем они нужны, какие партнёры могут их
+          обрабатывать и как вы можете управлять своими данными или удалить их.
         </p>
 
-        <h2>1. Локальное хранение данных</h2>
+        <h2>1. Данные, хранящиеся локально на устройстве</h2>
         <p>
-          Для игры в Block Cut не требуется регистрация аккаунта. Ваш прогресс уровней, монеты, открытые миры,
-          скины кубиков, серия «Вызова дня», рекорды Аркады, язык, настройки звука и конфиденциальности хранятся
-          локально на вашем устройстве.
+          Для игры в Block Cut не требуется регистрация или вход в аккаунт. Ваш прогресс кампании, монеты, открытые
+          миры, скины кубиков, серия «Вызова дня», рекорды Аркады, язык, настройки звука/вибрации и выбранные
+          настройки конфиденциальности хранятся локально на вашем устройстве.
         </p>
 
-        <h2>2. Диагностика сбоев и аналитика</h2>
-        <p>Для стабильной работы и балансировки игры мы используем сервисы Google Firebase:</p>
+        <h2>2. Диагностика сбоев и аналитика (Google Firebase)</h2>
+        <p>Для стабильной работы и улучшения баланса игры мы используем сервисы Google Firebase:</p>
         <ul>
           <li>
-            <strong>Firebase Crashlytics (Обязательно):</strong> собирает обезличенные отчёты об ошибках и базовые
-            характеристики устройства (версия ОС, модель) исключительно для исправления сбоев и зависаний.
+            <strong>Firebase Crashlytics (Обязательно):</strong> собирает обезличенные отчёты о сбоях, версию
+            приложения, версию ОС и модель устройства исключительно для исправления ошибок и вылетов.
           </li>
           <li>
-            <strong>Firebase Analytics (По желанию):</strong> собирает анонимную статистику прохождения уровней и
-            использования функций для улучшения баланса. Вы можете отключить аналитику в любой момент в меню
+            <strong>Firebase Analytics (По желанию):</strong> собирает обезличенную статистику прохождения уровней и
+            использования функций для настройки баланса. Вы можете отключить аналитику в любой момент в меню
             <em>Настройки → Условия и конфиденциальность → Настройки конфиденциальности</em>.
           </li>
         </ul>
+        <p>
+          Подробнее:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политика конфиденциальности Google</a>
+          и
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Конфиденциальность Firebase</a>.
+        </p>
 
         <h2>3. Внутриигровые покупки</h2>
         <p>
-          Все необязательные покупки в игре (наборы монет, отключение рекламы) обрабатываются исключительно через
-          <strong>Google Play Billing</strong> (на Android) или <strong>Apple App Store</strong> (на iOS). Мы не
-          получаем и не храним данные ваших банковских карт или платёжные реквизиты.
+          Необязательные покупки в игре (наборы монет, разовое отключение рекламы) обрабатываются напрямую и
+          безопасно через <strong>Google Play Billing</strong> (Android) или <strong>Apple App Store</strong> (iOS).
+          Мы не получаем, не видим и не храним данные ваших банковских карт или платёжные реквизиты — мы получаем
+          только подтверждение факта покупки от магазина для начисления или восстановления товаров.
+        </p>
+        <p>
+          Политики магазинов:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play</a> ·
+          <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple App Store</a>.
         </p>
 
-        <h2>4. Рекламные партнёры</h2>
+        <h2>4. Рекламные партнёры (когда реклама активна)</h2>
         <p>
-          Когда в игре активна реклама, могут показываться добровольные ролики за награду и стандартная реклама
-          через партнёрские сети — <strong>AppLovin MAX</strong> и <strong>Яндекс Рекламу</strong> (в зависимости
-          от региона). Где это требуется законом (GDPR в Европе/Великобритании, ATT на iOS), мы запрашиваем ваше
-          согласие на персонализацию рекламы. Персонализацию можно отключить в любой момент в
-          <em>Настройки → Условия и конфиденциальность → Настройки конфиденциальности</em> (при этом продолжит
-          показываться обычная неперсонализированная реклама).
+          В версиях Block Cut с включённой рекламой могут показываться добровольные ролики за награду и стандартная
+          реклама через партнёрские сети — <strong>AppLovin MAX</strong> и <strong>Яндекс Рекламу</strong> (в
+          зависимости от региона). В версиях без рекламы сторонние рекламные сети не собирают данные в приложении.
+        </p>
+        <p>
+          Когда реклама включена, рекламные партнёры могут обрабатывать рекламный идентификатор устройства
+          (AAID/IDFA), приблизительный регион по IP, технические параметры устройства и события показа рекламы для
+          подбора объявлений и защиты от мошенничества. Там, где этого требует закон (GDPR в Европе/Великобритании,
+          ATT на iOS), мы запрашиваем ваше явное согласие на персонализацию. Вы можете отключить персонализацию в
+          любой момент в <em>Настройки → Условия и конфиденциальность → Настройки конфиденциальности</em> (при этом
+          может показываться обычная неперсонализированная реклама) или сбросить рекламный идентификатор в
+          настройках вашего устройства.
+        </p>
+        <p>
+          Политики партнёров:
+          <a href="https://www.applovin.com/privacy/" target="_blank" rel="noopener noreferrer">AppLovin</a> ·
+          <a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener noreferrer">Яндекс</a>.
         </p>
 
         <h2>5. Проверка даты в «Вызове дня»</h2>
         <p>
           Для честной работы ежедневных серий игра может выполнять лёгкий интернет-запрос для сверки текущей
-          календарной даты. Личные данные при этом не передаются.
+          календарной даты. Личные данные пользователя при этом не передаются и не сохраняются.
         </p>
 
-        <h2>6. Конфиденциальность детей</h2>
+        <h2>6. Сроки хранения и передача данных</h2>
+        <ul>
+          <li>
+            <strong>Локальные данные:</strong> хранятся на вашем устройстве до удаления данных в игре или удаления
+            приложения.
+          </li>
+          <li>
+            <strong>Диагностика и аналитика:</strong> отчёты об ошибках Firebase Crashlytics хранятся обычно до 90
+            дней, события Firebase Analytics — до 14 месяцев согласно настройкам Google Firebase.
+          </li>
+          <li>
+            <strong>Международная передача:</strong> сторонние сервисы (Google, Apple, AppLovin, Яндекс) могут
+            обрабатывать технические данные на серверах за пределами вашей страны с применением предусмотренных
+            законом мер защиты.
+          </li>
+        </ul>
+
+        <h2>7. Конфиденциальность детей</h2>
         <p>
-          Игра предназначена для широкой аудитории и не ориентирована на детей младше 13 лет. Мы сознательно не
-          собираем персональные данные детей. Если вы считаете, что такие данные были переданы, напишите нам — мы
-          незамедлительно их удалим.
+          Block Cut рассчитана на широкую аудиторию и не предназначена для детей младше 13 лет (либо более высокого
+          минимального возраста цифрового согласия в вашей стране без согласия родителей). Мы сознательно не
+          собираем персональные данные детей. Если вы считаете, что такие данные были переданы, напишите на
+          <a href="mailto:namsesstudio@gmail.com">namsesstudio@gmail.com</a>, и мы незамедлительно их удалим.
         </p>
 
-        <h2>7. Ваши права и удаление данных</h2>
+        <h2>8. Ваши права (включая GDPR и CCPA/CPRA)</h2>
+        <ul>
+          <li>
+            <strong>Управление и удаление в игре:</strong> отключить аналитику и персонализацию рекламы можно в
+            любой момент в <em>Настройки → Условия и конфиденциальность → Настройки конфиденциальности</em>, а
+            удалить все локальные данные — через <em>Настройки → Условия и конфиденциальность → Удалить данные</em>
+            или удалением приложения. Постоянные покупки магазина всегда можно вернуть кнопкой
+            <em>Настройки → Восстановить покупки</em>.
+          </li>
+          <li>
+            <strong>Жители ЕЭЗ и Великобритании (GDPR):</strong> вы имеете право на доступ, исправление, удаление,
+            ограничение обработки, переносимость данных, отзыв согласия в любой момент и обращение в местный орган
+            по защите данных.
+          </li>
+          <li>
+            <strong>Жители Калифорнии (CCPA / CPRA):</strong> Namses не продаёт персональные данные за деньги. При
+            включённой рекламе вы можете отказаться от использования данных для персонализированной рекламы в
+            <em>Настройках конфиденциальности</em> без какого-либо ущемления ваших прав.
+          </li>
+        </ul>
+
+        <h2>9. Изменения и официальный язык</h2>
         <p>
-          Вы можете полностью удалить локальные данные игры в любой момент через
-          <em>Настройки → Условия и конфиденциальность → Удалить данные</em> или удалив приложение с устройства.
-          Нерасходуемые покупки магазина всегда можно вернуть кнопкой <em>Настройки → Восстановить покупки</em>.
+          Мы можем обновлять настоящую Политику по мере развития игры; актуальная редакция всегда доступна на этой
+          странице. В случае любых расхождений между переводами <strong>приоритет имеет версия на английском языке</strong>.
         </p>
 
-        <h2>8. Контакты</h2>
+        <h2>10. Контакты</h2>
         <p>
-          По всем вопросам конфиденциальности и поддержки обращайтесь к <strong>Namses</strong>:
+          По всем вопросам конфиденциальности, удаления данных и поддержки обращайтесь к <strong>Namses</strong>:
           <a href="mailto:namsesstudio@gmail.com">namsesstudio@gmail.com</a>.
         </p>
+
+        <div class="footer-nav">
+          <a href="/">Главная Block Cut</a>
+          <a href="/terms.html">Условия использования</a>
+        </div>
       </section>
     </main>
 
