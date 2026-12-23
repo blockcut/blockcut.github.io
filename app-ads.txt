@@ -1,0 +1,3 @@
+# Block Cut (Namses) — app-ads.txt
+# Populate this file after v1.0.0 goes live in Google Play / App Store with your exact
+# AppLovin MAX and Yandex Advertising Network publisher lines before releasing v1.0.1.

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Block Cut — Terms of Use</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b1636;
+        --card: #132454;
+        --border: rgba(154, 198, 255, 0.24);
+        --text: #eef4ff;
+        --muted: rgba(226, 238, 255, 0.76);
+        --accent: #67e8f9;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: radial-gradient(circle at top, #1b3884 0%, var(--bg) 65%);
+        color: var(--text);
+        line-height: 1.62;
+        padding: 24px 16px 48px;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 22px;
+        padding: 28px 24px;
+        box-shadow: 0 20px 50px rgba(3, 8, 24, 0.55);
+      }
+      .top {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 18px;
+      }
+      h1 { margin: 0; font-size: 26px; }
+      h2 { margin: 24px 0 8px; font-size: 18px; color: var(--accent); }
+      p, li { color: var(--muted); margin: 8px 0; font-size: 15px; }
+      ul { padding-left: 20px; }
+      a { color: var(--accent); }
+      .meta { font-size: 13px; color: rgba(226, 238, 255, 0.62); }
+      .lang-btns { display: inline-flex; gap: 8px; }
+      .lang-btns button {
+        border: 1px solid var(--border);
+        background: rgba(255, 255, 255, 0.08);
+        color: var(--text);
+        border-radius: 999px;
+        padding: 6px 14px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .lang-btns button.active {
+        background: #22c55e;
+        border-color: #86efac;
+        color: #052e16;
+      }
+      .hidden { display: none; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="top">
+        <div>
+          <h1 id="page-title">Terms of Use — Block Cut</h1>
+          <div class="meta">Developer: Namses · Last updated: December 23, 2026</div>
+        </div>
+        <div class="lang-btns" role="group" aria-label="Language">
+          <button type="button" id="btn-en" class="active" onclick="setLang('en')">English</button>
+          <button type="button" id="btn-ru" onclick="setLang('ru')">Русский</button>
+        </div>
+      </div>
+
+      <section id="content-en">
+        <p>
+          By downloading or playing <strong>Block Cut</strong> (published by <strong>Namses</strong>), you agree to
+          these Terms of Use. If you do not agree, please do not use the game.
+        </p>
+
+        <h2>1. License to Play</h2>
+        <p>
+          Namses grants you a personal, non-exclusive, non-transferable, revocable license to download and play
+          Block Cut on your compatible mobile device for personal, non-commercial entertainment.
+        </p>
+
+        <h2>2. Virtual Items &amp; In-App Purchases</h2>
+        <ul>
+          <li>
+            Block Cut offers optional virtual items (such as coins, cube themes, Arcade tickets, and one-time ad
+            removal). Virtual items have no real-world monetary value and cannot be exchanged for real money.
+          </li>
+          <li>
+            All payments are processed by Google Play or Apple App Store. Refund requests are governed by Google
+            Play or Apple App Store refund policies.
+          </li>
+          <li>
+            One-time permanent upgrades (such as ad removal) can be restored on the same store account using the
+            in-game <em>Restore Purchases</em> button.
+          </li>
+        </ul>
+
+        <h2>3. Fair Play</h2>
+        <p>
+          You agree not to reverse-engineer, modify, cheat, automate, or disrupt the game or its services (including
+          manipulating device clocks to exploit Daily Challenge rewards).
+        </p>
+
+        <h2>4. Updates &amp; Availability</h2>
+        <p>
+          We may update Block Cut from time to time to add worlds, tune game balance, fix bugs, or improve
+          performance. The game is provided “as is” without warranties of any kind to the fullest extent permitted
+          by applicable law.
+        </p>
+
+        <h2>5. Intellectual Property</h2>
+        <p>
+          All artwork, 3D visuals, audio, music, code, and trademarks in Block Cut belong to <strong>Namses</strong>.
+        </p>
+
+        <h2>6. Changes &amp; Contact</h2>
+        <p>
+          We may update these Terms of Use when needed; the latest version will always be available at this page.
+          For support or legal inquiries, contact:
+          <a href="mailto:namsesstudio@gmail.com">namsesstudio@gmail.com</a>.
+        </p>
+      </section>
+
+      <section id="content-ru" class="hidden">
+        <p>
+          Скачивая или запуская игру <strong>Block Cut</strong> (разработчик <strong>Namses</strong>), вы
+          соглашаетесь с настоящими Условиями использования. Если вы не согласны с ними, пожалуйста, не используйте
+          приложение.
+        </p>
+
+        <h2>1. Лицензия на использование</h2>
+        <p>
+          Namses предоставляет вам личную, неисключительную, непередаваемую и отзывную лицензию на загрузку и
+          использование Block Cut на вашем мобильном устройстве исключительно в личных некоммерческих целях.
+        </p>
+
+        <h2>2. Виртуальные предметы и покупки</h2>
+        <ul>
+          <li>
+            В Block Cut доступны необязательные виртуальные предметы (монеты, скины, билеты Аркады и разовое
+            отключение рекламы). Виртуальные предметы не имеют реальной денежной стоимости и не подлежат обмену
+            на реальные деньги.
+          </li>
+          <li>
+            Все платежи обрабатываются магазинами Google Play или Apple App Store. Возврат средств регулируется
+            правилами соответствующего магазина.
+          </li>
+          <li>
+            Разовые постоянные покупки (например, отключение рекламы) можно восстановить на том же аккаунте
+            магазина кнопкой <em>Восстановить покупки</em> в игре.
+          </li>
+        </ul>
+
+        <h2>3. Честная игра</h2>
+        <p>
+          Вы обязуетесь не взламывать, не модифицировать игру, не использовать читы и автоматизацию, а также не
+          обходить проверку даты в «Вызове дня».
+        </p>
+
+        <h2>4. Обновления и доступность</h2>
+        <p>
+          Мы можем периодически обновлять Block Cut, добавлять новые миры, улучшать баланс и исправлять ошибки.
+          Игра предоставляется «как есть» в пределах, допускаемых применимым законодательством.
+        </p>
+
+        <h2>5. Интеллектуальная собственность</h2>
+        <p>
+          Вся графика, 3D-элементы, музыка, звуки, код и бренд Block Cut принадлежат <strong>Namses</strong>.
+        </p>
+
+        <h2>6. Изменения и контакты</h2>
+        <p>
+          Мы можем обновлять настоящие Условия использования; актуальная версия всегда размещена на этой странице.
+          По вопросам поддержки и правовым обращениям пишите на:
+          <a href="mailto:namsesstudio@gmail.com">namsesstudio@gmail.com</a>.
+        </p>
+      </section>
+    </main>
+
+    <script>
+      function setLang(l) {
+        document.getElementById('content-en').classList.toggle('hidden', l !== 'en');
+        document.getElementById('content-ru').classList.toggle('hidden', l !== 'ru');
+        document.getElementById('btn-en').classList.toggle('active', l === 'en');
+        document.getElementById('btn-ru').classList.toggle('active', l === 'ru');
+        document.getElementById('page-title').textContent =
+          l === 'ru' ? 'Условия использования — Block Cut' : 'Terms of Use — Block Cut';
+      }
+      if ((navigator.language || '').toLowerCase().startsWith('ru')) setLang('ru');
+    </script>
+  </body>
+</html>
