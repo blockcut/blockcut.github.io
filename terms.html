@@ -78,8 +78,8 @@
       <div class="top">
         <div>
           <h1 id="page-title">Terms of Use — Block Cut</h1>
-          <div class="meta">
-            App: Block Cut (com.blockcut.game) · Developer: Namses · Effective: December 23, 2026
+          <div class="meta" id="page-meta">
+            App: Block Cut (com.blockcut.game) · Developer: Namses · Effective: December 26, 2026
           </div>
         </div>
         <div class="lang-btns" role="group" aria-label="Language">
@@ -103,11 +103,15 @@
           behalf.
         </p>
 
-        <h2>2. License to Play</h2>
+        <h2>2. License to Play &amp; Store Platforms</h2>
         <p>
           Namses grants you a personal, limited, non-exclusive, non-transferable, non-sublicensable, revocable
           license to download and play Block Cut on a compatible mobile device solely for your personal,
-          non-commercial entertainment.
+          non-commercial entertainment. These Terms are concluded solely between you and Namses — not with Google
+          or Apple. Namses is solely responsible for Block Cut, its content, maintenance, and support; neither
+          Google nor Apple has any obligation to furnish maintenance, support, or warranty services for the game.
+          On iOS devices, Apple Inc. and its subsidiaries are third-party beneficiaries of these Terms with the
+          right to enforce them against you.
         </p>
 
         <h2>3. Virtual Items, In-App Purchases &amp; Local Progress</h2>
@@ -202,11 +206,14 @@
           который принимает настоящие Условия от вашего имени.
         </p>
 
-        <h2>2. Лицензия на использование</h2>
+        <h2>2. Лицензия и магазины приложений</h2>
         <p>
           Namses предоставляет вам личную, ограниченную, неисключительную, непередаваемую и отзывную лицензию на
           загрузку и использование Block Cut на совместимом мобильном устройстве исключительно в личных
-          некоммерческих целях.
+          некоммерческих целях. Настоящие Условия заключены исключительно между вами и Namses, а не с Google или
+          Apple. Namses несёт полную ответственность за игру, её содержание и поддержку; Google и Apple не обязаны
+          оказывать техническую поддержку или предоставлять гарантии в отношении игры. На устройствах iOS компания
+          Apple Inc. и её дочерние структуры являются сторонними выгодоприобретателями настоящих Условий.
         </p>
 
         <h2>3. Виртуальные предметы, покупки и локальный прогресс</h2>
@@ -288,12 +295,17 @@
 
     <script>
       function setLang(l) {
+        document.documentElement.lang = l;
         document.getElementById('content-en').classList.toggle('hidden', l !== 'en');
         document.getElementById('content-ru').classList.toggle('hidden', l !== 'ru');
         document.getElementById('btn-en').classList.toggle('active', l === 'en');
         document.getElementById('btn-ru').classList.toggle('active', l === 'ru');
         document.getElementById('page-title').textContent =
           l === 'ru' ? 'Условия использования — Block Cut' : 'Terms of Use — Block Cut';
+        document.getElementById('page-meta').textContent =
+          l === 'ru'
+            ? 'Приложение: Block Cut (com.blockcut.game) · Разработчик: Namses · Редакция от 26 декабря 2026 г.'
+            : 'App: Block Cut (com.blockcut.game) · Developer: Namses · Effective: December 26, 2026';
       }
       if ((navigator.language || '').toLowerCase().startsWith('ru')) setLang('ru');
     </script>

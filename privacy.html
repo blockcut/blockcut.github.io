@@ -78,8 +78,8 @@
       <div class="top">
         <div>
           <h1 id="page-title">Privacy Policy — Block Cut</h1>
-          <div class="meta">
-            App: Block Cut (com.blockcut.game) · Developer: Namses · Effective: December 23, 2026
+          <div class="meta" id="page-meta">
+            App: Block Cut (com.blockcut.game) · Developer: Namses · Effective: December 26, 2026
           </div>
         </div>
         <div class="lang-btns" role="group" aria-label="Language">
@@ -99,21 +99,27 @@
         <h2>1. Data Stored Locally on Your Device</h2>
         <p>
           No user account or sign-in is required to play Block Cut. Your level progress, coins, unlocked worlds,
-          cube themes, Daily Challenge streaks, Arcade high scores, language, sound/haptics preferences, and privacy
-          choices are stored strictly locally on your device.
+          cube themes, Daily Challenge streaks, Arcade high scores, language, sound/haptics/notification preferences,
+          and privacy choices are stored strictly locally on your device (with cloud OS auto-backup disabled).
         </p>
 
         <h2>2. Diagnostics &amp; Gameplay Analytics (Google Firebase)</h2>
-        <p>To keep Block Cut stable, fast, and well-balanced, we use Google Firebase services:</p>
+        <p>
+          We do not collect your name, email address, or account credentials in the game. To keep Block Cut stable,
+          fast, and well-balanced, we use Google Firebase services:
+        </p>
         <ul>
           <li>
-            <strong>Firebase Crashlytics (Essential):</strong> collects anonymized crash reports, stack traces,
-            app version, OS version, and device model strictly to diagnose crashes and maintain app stability.
+            <strong>Firebase Crashlytics (Essential):</strong> collects crash reports, stack traces, a pseudonymous
+            Crashlytics installation UUID, app version, OS version, and device model strictly to diagnose crashes
+            and maintain app stability.
           </li>
           <li>
-            <strong>Firebase Analytics (Optional):</strong> collects anonymized, aggregated gameplay and session
-            events (such as level starts, completions, and feature usage) to tune difficulty and improve game
-            experience. You may turn off Analytics at any time in
+            <strong>Firebase Analytics (Optional):</strong> processes a pseudonymous Firebase App Instance ID,
+            approximate region derived from IP address, and aggregated gameplay, in-app purchase, and local
+            notification interaction events (such as level starts, completions, feature usage, purchases, and
+            reminder opens) to tune difficulty and improve game experience. Analytics collection is disabled until
+            you accept our terms, and you may turn it off at any time in
             <em>Settings → Terms &amp; Privacy → Privacy Preferences</em>.
           </li>
         </ul>
@@ -124,28 +130,56 @@
           <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a>.
         </p>
 
-        <h2>3. In-App Purchases</h2>
-        <p>
-          Optional in-app purchases (such as virtual coin packs) are processed securely and directly by
-          <strong>Google Play Billing</strong> (Android) or <strong>Apple App Store</strong> (iOS). We never
-          collect, see, or store your payment card numbers or billing credentials — we only receive store
-          transaction confirmations required to deliver or restore your items.
-        </p>
+        <h2>3. In-App Purchases &amp; Advertising Status</h2>
+        <ul>
+          <li>
+            <strong>In-App Purchases:</strong> optional one-time in-app purchases (such as virtual coin packs and
+            permanent unlocks; no subscriptions) are processed securely and directly by
+            <strong>Google Play Billing</strong> (Android) or <strong>Apple App Store</strong> (iOS). We never
+            collect, see, or store your payment card numbers or billing credentials — we only receive store
+            transaction confirmations required to deliver or restore your items.
+          </li>
+          <li>
+            <strong>Advertising (Current Version):</strong> Block Cut currently ships ad-free and does not access
+            your device Advertising ID (<code>AD_ID</code>). If optional or third-party advertising is added in a
+            future update, this Privacy Policy and in-app privacy controls will be updated before activation.
+          </li>
+        </ul>
         <p>
           Store privacy policies:
           <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play</a> ·
           <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple App Store</a>.
         </p>
 
-        <h2>4. Online Time Verification</h2>
-        <p>
-          Certain time-based gameplay features (such as Daily Challenge) may perform a lightweight internet request
-          to verify the current calendar date for consistent scheduling. No personal profile or account identifiers
-          are sent or stored by us for this check.
-        </p>
-
-        <h2>5. Data Retention &amp; International Transfers</h2>
+        <h2>4. Local Notifications, Online Time Verification &amp; Fonts</h2>
         <ul>
+          <li>
+            <strong>Local Reminders (Optional):</strong> if you grant notification permission
+            (<code>POST_NOTIFICATIONS</code> on Android 13+), Block Cut schedules strictly on-device local reminders
+            (such as Arcade ticket refills, Daily Challenge streaks, or gentle inactivity reminders). No remote push
+            server or push notification token is used. You can turn reminders on or off at any time in
+            <em>Settings → Notifications</em> or your device settings.
+          </li>
+          <li>
+            <strong>Online Time Verification:</strong> time-based features (such as Daily Challenge) perform
+            lightweight date-check requests to public connectivity/time endpoints hosted by Google, Cloudflare, and
+            Block Cut’s static GitHub Pages host so daily schedules remain accurate. Standard network metadata (such
+            as your IP address) is processed only in transit to deliver the response and is never stored by Namses.
+          </li>
+          <li>
+            <strong>Fonts:</strong> the app may request display font files from Google Fonts; standard HTTP request
+            metadata (such as IP address and user agent) is handled solely to serve font files.
+          </li>
+        </ul>
+
+        <h2>5. Data Security, Retention &amp; International Transfers</h2>
+        <ul>
+          <li>
+            <strong>Encryption in transit:</strong> all Firebase diagnostics/analytics, store billing, and secure
+            web communications are encrypted in transit using HTTPS/TLS. Lightweight zero-payload public
+            <code>/generate_204</code> header checks may use plain HTTP solely to read the server date header when
+            an incorrect device clock prevents TLS verification.
+          </li>
           <li>
             <strong>Local game data:</strong> remains on your device until you erase it inside the app or uninstall
             Block Cut.
@@ -156,9 +190,9 @@
             settings.
           </li>
           <li>
-            <strong>International transfers:</strong> service providers (Google and Apple) may process technical
-            diagnostics or purchase verification data on servers located outside your country under applicable legal
-            safeguards (such as Standard Contractual Clauses).
+            <strong>International transfers:</strong> service providers (Google, Apple, Cloudflare, and GitHub) may
+            process technical diagnostics, purchase verification, or network delivery data on servers outside your
+            country under applicable legal safeguards (such as Standard Contractual Clauses).
           </li>
         </ul>
 
@@ -175,9 +209,10 @@
         <ul>
           <li>
             <strong>In-App Controls &amp; Deletion:</strong> you can turn off optional Analytics at any time in
-            <em>Settings → Terms &amp; Privacy → Privacy Preferences</em>, and delete all local game data at any
-            time via <em>Settings → Terms &amp; Privacy → Delete Data</em> or by uninstalling the app. Eligible
-            non-consumable store purchases can be restored via <em>Settings → Restore Purchases</em>.
+            <em>Settings → Terms &amp; Privacy → Privacy Preferences</em>, and erase all local game data (including
+            resetting your local Firebase Analytics identifier and cancelling scheduled reminders) at any time via
+            <em>Settings → Terms &amp; Privacy → Delete Data</em> or by uninstalling the app. Eligible permanent
+            store purchases can be restored via <em>Settings → Restore Purchases</em>.
           </li>
           <li>
             <strong>EEA &amp; UK Residents (GDPR):</strong> you have the right to request access, rectification,
@@ -222,21 +257,28 @@
         <h2>1. Данные, хранящиеся локально на устройстве</h2>
         <p>
           Для игры в Block Cut не требуется регистрация или вход в аккаунт. Ваш прогресс уровней, монеты, открытые
-          миры, скины кубиков, серия «Вызова дня», рекорды Аркады, язык, настройки звука/вибрации и выбранные
-          настройки конфиденциальности хранятся локально на вашем устройстве.
+          миры, скины кубиков, серия «Вызова дня», рекорды Аркады, язык, настройки звука, вибрации, уведомлений и
+          конфиденциальности хранятся строго локально на вашем устройстве (облачное автокопирование ОС отключено).
         </p>
 
         <h2>2. Диагностика сбоев и аналитика (Google Firebase)</h2>
-        <p>Для стабильной работы и улучшения баланса игры мы используем сервисы Google Firebase:</p>
+        <p>
+          Мы не собираем ваше имя, адрес электронной почты или учётные данные внутри игры. Для стабильной работы и
+          улучшения баланса мы используем сервисы Google Firebase:
+        </p>
         <ul>
           <li>
-            <strong>Firebase Crashlytics (Обязательно):</strong> собирает обезличенные отчёты о сбоях, версию
-            приложения, версию ОС и модель устройства исключительно для исправления ошибок и вылетов.
+            <strong>Firebase Crashlytics (Обязательно):</strong> собирает отчёты о сбоях, стек ошибок, технический
+            идентификатор установки Crashlytics UUID, версию приложения, версию ОС и модель устройства исключительно
+            для исправления ошибок и вылетов.
           </li>
           <li>
-            <strong>Firebase Analytics (По желанию):</strong> собирает обезличенную статистику прохождения уровней и
-            использования функций для настройки баланса. Вы можете отключить аналитику в любой момент в меню
-            <em>Настройки → Условия и конфиденциальность → Настройки конфиденциальности</em>.
+            <strong>Firebase Analytics (По желанию):</strong> обрабатывает технический идентификатор экземпляра
+            приложения (Firebase App Instance ID), примерный регион по IP-адресу и обезличенные события игрового
+            процесса, внутриигровых покупок и переходов по локальным уведомлениям (запуск и прохождение уровней,
+            использование функций и напоминаний) для настройки баланса. Сбор аналитики отключён до принятия условий,
+            и вы можете выключить его в любой момент в меню
+            <em>Настройки → Условия и приватность → Настройки конфиденциальности</em>.
           </li>
         </ul>
         <p>
@@ -246,28 +288,56 @@
           <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Конфиденциальность Firebase</a>.
         </p>
 
-        <h2>3. Внутриигровые покупки</h2>
-        <p>
-          Необязательные покупки в игре (например, наборы виртуальных монет) обрабатываются напрямую и безопасно
-          через <strong>Google Play Billing</strong> (Android) или <strong>Apple App Store</strong> (iOS). Мы не
-          получаем, не видим и не храним данные ваших банковских карт или платёжные реквизиты — мы получаем только
-          подтверждение факта покупки от магазина для начисления или восстановления товаров.
-        </p>
+        <h2>3. Внутриигровые покупки и реклама</h2>
+        <ul>
+          <li>
+            <strong>Внутриигровые покупки:</strong> необязательные разовые покупки (наборы виртуальных монет и
+            постоянные разблокировки; подписок нет) обрабатываются напрямую и безопасно через
+            <strong>Google Play Billing</strong> (Android) или <strong>Apple App Store</strong> (iOS). Мы не
+            получаем, не видим и не храним данные ваших банковских карт или платёжные реквизиты — мы получаем только
+            подтверждение покупки от магазина для начисления или восстановления товаров.
+          </li>
+          <li>
+            <strong>Реклама (текущая версия):</strong> текущая версия Block Cut не содержит рекламы и не
+            запрашивает рекламный идентификатор устройства (<code>AD_ID</code>). Если в будущих обновлениях появится
+            реклама, настоящая Политика и настройки конфиденциальности в игре будут обновлены заранее.
+          </li>
+        </ul>
         <p>
           Политики магазинов:
           <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play</a> ·
           <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple App Store</a>.
         </p>
 
-        <h2>4. Онлайн-проверка даты</h2>
-        <p>
-          Отдельные игровые режимы с ежедневным расписанием (например, «Вызов дня») могут выполнять лёгкий
-          интернет-запрос для сверки текущей календарной даты. Личные данные пользователя при этом не передаются и
-          не сохраняются.
-        </p>
-
-        <h2>5. Сроки хранения и передача данных</h2>
+        <h2>4. Локальные уведомления, онлайн-проверка даты и шрифты</h2>
         <ul>
+          <li>
+            <strong>Локальные напоминания (по желанию):</strong> при вашем разрешении
+            (<code>POST_NOTIFICATIONS</code> на Android 13+) игра планирует уведомления строго локально на самом
+            устройстве (восстановление билетов Аркады, напоминание о серии «Вызова дня» или мягкое напоминание при
+            долгой паузе). Удалённый push-сервер и push-токены не используются. Уведомления можно включить или
+            выключить в любой момент в меню <em>Настройки → Уведомления</em> или в настройках телефона.
+          </li>
+          <li>
+            <strong>Онлайн-проверка даты:</strong> режимы с ежедневным расписанием («Вызов дня») выполняют лёгкий
+            запрос для сверки текущей календарной даты к общедоступным серверам Google, Cloudflare и статической
+            странице Block Cut на GitHub Pages. Стандартные технические данные соединения (например, IP-адрес)
+            используются только для доставки ответа и не сохраняются Namses.
+          </li>
+          <li>
+            <strong>Шрифты:</strong> приложение может загружать файлы шрифтов из Google Fonts; стандартные сетевые
+            метаданные (IP-адрес и данные браузера) используются исключительно для передачи файлов шрифтов.
+          </li>
+        </ul>
+
+        <h2>5. Безопасность, сроки хранения и передача данных</h2>
+        <ul>
+          <li>
+            <strong>Шифрование при передаче:</strong> вся передача данных аналитики, отчётов о сбоях, покупок и
+            защищённых страниц шифруется по протоколу HTTPS/TLS. Лёгкие запросы без передачи данных к
+            <code>/generate_204</code> могут использовать HTTP только для чтения заголовка даты сервера, когда
+            сбитые часы устройства не позволяют установить TLS-соединение.
+          </li>
           <li>
             <strong>Локальные данные:</strong> хранятся на вашем устройстве до удаления данных в игре или удаления
             приложения.
@@ -277,9 +347,9 @@
             события Firebase Analytics — до 14 месяцев согласно настройкам Google Firebase.
           </li>
           <li>
-            <strong>Международная передача:</strong> поставщики сервисов (Google и Apple) могут обрабатывать
-            технические данные диагностики и подтверждения покупок на серверах за пределами вашей страны с
-            применением предусмотренных законом мер защиты.
+            <strong>Международная передача:</strong> поставщики сервисов (Google, Apple, Cloudflare и GitHub) могут
+            обрабатывать технические данные диагностики, подтверждения покупок и сетевые запросы на серверах за
+            пределами вашей страны с применением предусмотренных законом мер защиты.
           </li>
         </ul>
 
@@ -295,10 +365,10 @@
         <ul>
           <li>
             <strong>Управление и удаление в игре:</strong> отключить необязательную аналитику можно в любой момент в
-            <em>Настройки → Условия и конфиденциальность → Настройки конфиденциальности</em>, а удалить все
-            локальные данные — через <em>Настройки → Условия и конфиденциальность → Удалить данные</em> или
-            удалением приложения. Нерасходуемые покупки магазина можно восстановить через
-            <em>Настройки → Восстановить покупки</em>.
+            <em>Настройки → Условия и приватность → Настройки конфиденциальности</em>, а удалить все локальные
+            данные (включая сброс локального идентификатора Firebase Analytics и отмену напоминаний) — через
+            <em>Настройки → Условия и приватность → Удалить данные</em> или удалением приложения. Постоянные
+            покупки магазина можно восстановить через <em>Настройки → Восстановить покупки</em>.
           </li>
           <li>
             <strong>Жители ЕЭЗ и Великобритании (GDPR):</strong> вы имеете право на доступ, исправление, удаление,
@@ -332,12 +402,17 @@
 
     <script>
       function setLang(l) {
+        document.documentElement.lang = l;
         document.getElementById('content-en').classList.toggle('hidden', l !== 'en');
         document.getElementById('content-ru').classList.toggle('hidden', l !== 'ru');
         document.getElementById('btn-en').classList.toggle('active', l === 'en');
         document.getElementById('btn-ru').classList.toggle('active', l === 'ru');
         document.getElementById('page-title').textContent =
           l === 'ru' ? 'Политика конфиденциальности — Block Cut' : 'Privacy Policy — Block Cut';
+        document.getElementById('page-meta').textContent =
+          l === 'ru'
+            ? 'Приложение: Block Cut (com.blockcut.game) · Разработчик: Namses · Редакция от 26 декабря 2026 г.'
+            : 'App: Block Cut (com.blockcut.game) · Developer: Namses · Effective: December 26, 2026';
       }
       if ((navigator.language || '').toLowerCase().startsWith('ru')) setLang('ru');
     </script>
