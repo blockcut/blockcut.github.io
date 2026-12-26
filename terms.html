@@ -300,6 +300,8 @@
         document.getElementById('content-ru').classList.toggle('hidden', l !== 'ru');
         document.getElementById('btn-en').classList.toggle('active', l === 'en');
         document.getElementById('btn-ru').classList.toggle('active', l === 'ru');
+        document.title =
+          l === 'ru' ? 'Block Cut — Условия использования' : 'Block Cut — Terms of Use';
         document.getElementById('page-title').textContent =
           l === 'ru' ? 'Условия использования — Block Cut' : 'Terms of Use — Block Cut';
         document.getElementById('page-meta').textContent =
