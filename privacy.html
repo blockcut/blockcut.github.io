@@ -174,7 +174,7 @@
             <strong>Encryption in transit:</strong> all Firebase diagnostics/analytics, store billing, and secure
             web communications are encrypted in transit using HTTPS/TLS. Lightweight zero-payload public
             <code>/generate_204</code> header checks may use plain HTTP solely to read the server date header when
-            an incorrect device clock prevents TLS verification.
+            HTTPS verification fails (for example, when an incorrect device clock prevents TLS verification).
           </li>
           <li>
             <strong>Local game data:</strong> remains on your device until you erase it inside the app or uninstall
@@ -211,10 +211,12 @@
             store purchases can be restored via <em>Settings → Restore Purchases</em>.
           </li>
           <li>
-            <strong>EEA &amp; UK Residents (GDPR):</strong> you have the right to request access, rectification,
-            erasure, restriction, or portability of personal data processed about you, to withdraw consent at any
-            time without affecting prior lawful processing, and to lodge a complaint with your local data protection
-            supervisory authority.
+            <strong>EEA &amp; UK Residents (GDPR):</strong> we process data based on contract performance
+            (delivering gameplay, purchases, and Daily Challenge), legitimate interests (essential Crashlytics
+            stability diagnostics), and your consent (optional Analytics and local reminders). You have the right to
+            request access, rectification, erasure, restriction, or portability of personal data processed about you,
+            to object to processing based on legitimate interests, to withdraw consent at any time without affecting
+            prior lawful processing, and to lodge a complaint with your local data protection supervisory authority.
           </li>
           <li>
             <strong>California Residents (CCPA / CPRA):</strong> Namses does not sell or share your personal
@@ -327,8 +329,8 @@
           <li>
             <strong>Шифрование при передаче:</strong> вся передача данных аналитики, отчётов о сбоях, покупок и
             защищённых страниц шифруется по протоколу HTTPS/TLS. Лёгкие запросы без передачи данных к
-            <code>/generate_204</code> могут использовать HTTP только для чтения заголовка даты сервера, когда
-            сбитые часы устройства не позволяют установить TLS-соединение.
+            <code>/generate_204</code> могут использовать HTTP только для чтения заголовка даты сервера, если
+            HTTPS-проверка недоступна (например, когда сбитые часы устройства не позволяют установить TLS-соединение).
           </li>
           <li>
             <strong>Локальные данные:</strong> хранятся на вашем устройстве до удаления данных в игре или удаления
@@ -363,9 +365,12 @@
             покупки магазина можно восстановить через <em>Настройки → Восстановить покупки</em>.
           </li>
           <li>
-            <strong>Жители ЕЭЗ и Великобритании (GDPR):</strong> вы имеете право на доступ, исправление, удаление,
-            ограничение обработки, переносимость данных, отзыв согласия в любой момент и обращение в местный орган
-            по защите данных.
+            <strong>Жители ЕЭЗ и Великобритании (GDPR):</strong> обработка данных осуществляется на основании
+            исполнения договора (обеспечение игры, покупок и «Вызова дня»), законных интересов (обязательная
+            диагностика сбоев Crashlytics) и вашего согласия (необязательная аналитика и локальные напоминания).
+            Вы имеете право на доступ, исправление, удаление, ограничение обработки, переносимость данных,
+            возражение против обработки на основании законных интересов, отзыв согласия в любой момент без влияния
+            на законность обработки до отзыва и обращение в местный орган по защите данных.
           </li>
           <li>
             <strong>Жители Калифорнии (CCPA / CPRA):</strong> Namses не продаёт и не передаёт персональные данные
